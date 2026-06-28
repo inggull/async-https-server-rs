@@ -1,0 +1,14 @@
+[package]
+name = "async-https-server"
+version = "0.1.0"
+authors = ["Junseop Weon <weonjs2129@gamil.com>"]
+edition = "2024"
+license = "Apache-2.0"
+homepage = "https://github.com/inggull/async-https-server-rs"
+description = "An Asynchronous HTTPS Server"
+
+[dependencies]
+time = { path = "../time" }
+log = { path = "../log" }
+masync = { path = "../masync/masync" }
+rustls = "0.23"
